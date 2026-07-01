@@ -22,6 +22,8 @@ app.use("/api/campaigns", require("./routes/campaign.routes"));
 
 app.use("/api/ai", require("./routes/ai.routes"));
 
+app.use("/api/journeys",require("./routes/journey.routes"));
+
 const PORT = process.env.PORT || 5000;
 
 app.listen(PORT, () => {
